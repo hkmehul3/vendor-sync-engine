@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vendor Sync Engine — SAP / Anaplan Reconciliation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script>window.SYNC_DATA = {"summary": {"totalKeys": 36, "totalAuditEntries": 47, "fieldResolutions": 39, "recordsCreated": 8, "sapWins": 26, "anaplanWins": 13, "writesFailed": 0, "totalRetries": 55}, "audit": [{"id": 47, "timestamp": "2026-07-05T15:04:14.041233+00:00", "key": ["SLS", "6700", 2026, 6], "field": "actual_amount", "sapValue": "71530.25", "anaplanValue": "60648.37", "winnerSystem": "SAP", "winningValue": "71530.25", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 46, "timestamp": "2026-07-05T15:04:14.000481+00:00", "key": ["SLS", "6700", 2026, 6], "field": "budget_amount", "sapValue": "66490.65", "anaplanValue": "76326.53", "winnerSystem": "ANAPLAN", "winningValue": "76326.53", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 45, "timestamp": "2026-07-05T15:04:13.961611+00:00", "key": ["SLS", "6700", 2026, 6], "field": "department_name", "sapValue": "Sales", "anaplanValue": "Sales (Old Name)", "winnerSystem": "SAP", "winningValue": "Sales", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.249910+00:00 >= Anaplan 2026-07-02T15:04:11.249923+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 44, "timestamp": "2026-07-05T15:04:13.922163+00:00", "key": ["SLS", "6700", 2026, 4], "field": "actual_amount", "sapValue": "50838.25", "anaplanValue": "43601.34", "winnerSystem": "SAP", "winningValue": "50838.25", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 43, "timestamp": "2026-07-05T15:04:13.901098+00:00", "key": ["SLS", "6700", 2026, 4], "field": "budget_amount", "sapValue": "41962.33", "anaplanValue": "41411.01", "winnerSystem": "ANAPLAN", "winningValue": "41411.01", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 42, "timestamp": "2026-07-05T15:04:13.858483+00:00", "key": ["SLS", "6700", 2026, 4], "field": "department_name", "sapValue": "Sales", "anaplanValue": "Sales (Old Name)", "winnerSystem": "SAP", "winningValue": "Sales", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.242370+00:00 >= Anaplan 2026-07-02T15:04:11.242403+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 41, "timestamp": "2026-07-05T15:04:13.834264+00:00", "key": ["SLS", "6200", 2026, 6], "field": "actual_amount", "sapValue": "27379.53", "anaplanValue": "23509.71", "winnerSystem": "SAP", "winningValue": "27379.53", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 40, "timestamp": "2026-07-05T15:04:13.793466+00:00", "key": ["SLS", "6200", 2026, 6], "field": "budget_amount", "sapValue": "22744.51", "anaplanValue": "25306.53", "winnerSystem": "ANAPLAN", "winningValue": "25306.53", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 39, "timestamp": "2026-07-05T15:04:13.754027+00:00", "key": ["SLS", "6200", 2026, 6], "field": "department_name", "sapValue": "Sales", "anaplanValue": "Sales (Old Name)", "winnerSystem": "SAP", "winningValue": "Sales", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.237770+00:00 >= Anaplan 2026-07-02T15:04:11.237804+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 2}, {"id": 38, "timestamp": "2026-07-05T15:04:13.621185+00:00", "key": ["SLS", "6200", 2026, 5], "field": "actual_amount", "sapValue": "30036.92", "anaplanValue": "27801.75", "winnerSystem": "SAP", "winningValue": "30036.92", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 37, "timestamp": "2026-07-05T15:04:13.585165+00:00", "key": ["SLS", "6200", 2026, 5], "field": "budget_amount", "sapValue": "28264.6", "anaplanValue": "28171.01", "winnerSystem": "ANAPLAN", "winningValue": "28171.01", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 36, "timestamp": "2026-07-05T15:04:13.552861+00:00", "key": ["SLS", "6200", 2026, 5], "field": "department_name", "sapValue": "Sales", "anaplanValue": "Sales (Old Name)", "winnerSystem": "SAP", "winningValue": "Sales", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.234073+00:00 >= Anaplan 2026-07-02T15:04:11.234104+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 35, "timestamp": "2026-07-05T15:04:13.498169+00:00", "key": ["SLS", "6200", 2026, 4], "field": "actual_amount", "sapValue": "67587.87", "anaplanValue": "61022.6", "winnerSystem": "SAP", "winningValue": "67587.87", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 34, "timestamp": "2026-07-05T15:04:13.470615+00:00", "key": ["SLS", "6200", 2026, 4], "field": "budget_amount", "sapValue": "56763.76", "anaplanValue": "64940.72", "winnerSystem": "ANAPLAN", "winningValue": "64940.72", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 33, "timestamp": "2026-07-05T15:04:13.436117+00:00", "key": ["SLS", "6200", 2026, 4], "field": "department_name", "sapValue": "Sales", "anaplanValue": "Sales (Old Name)", "winnerSystem": "SAP", "winningValue": "Sales", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.229032+00:00 >= Anaplan 2026-07-02T15:04:11.229049+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 32, "timestamp": "2026-07-05T15:04:13.387138+00:00", "key": ["SLS", "6000", 2026, 6], "field": "actual_amount", "sapValue": "47685.07", "anaplanValue": "43396.64", "winnerSystem": "SAP", "winningValue": "47685.07", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 31, "timestamp": "2026-07-05T15:04:13.348432+00:00", "key": ["SLS", "6000", 2026, 6], "field": "budget_amount", "sapValue": "40983.69", "anaplanValue": "41898.74", "winnerSystem": "ANAPLAN", "winningValue": "41898.74", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 30, "timestamp": "2026-07-05T15:04:13.302255+00:00", "key": ["SLS", "6000", 2026, 6], "field": "department_name", "sapValue": "Sales", "anaplanValue": "Sales (Old Name)", "winnerSystem": "SAP", "winningValue": "Sales", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.224463+00:00 >= Anaplan 2026-07-02T15:04:11.224498+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 29, "timestamp": "2026-07-05T15:04:13.261084+00:00", "key": ["OPS", "6700", 2026, 5], "field": "__record_created__", "sapValue": "None", "anaplanValue": "None", "winnerSystem": "SOURCE", "winningValue": "None", "reason": "record missing in ANAPLAN, created from source system", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 2}, {"id": 28, "timestamp": "2026-07-05T15:04:13.147820+00:00", "key": ["OPS", "6700", 2026, 4], "field": "__record_created__", "sapValue": "None", "anaplanValue": "None", "winnerSystem": "SOURCE", "winningValue": "None", "reason": "record missing in SAP, created from source system", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 27, "timestamp": "2026-07-05T15:04:13.107748+00:00", "key": ["OPS", "6200", 2026, 6], "field": "__record_created__", "sapValue": "None", "anaplanValue": "None", "winnerSystem": "SOURCE", "winningValue": "None", "reason": "record missing in ANAPLAN, created from source system", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 26, "timestamp": "2026-07-05T15:04:13.057593+00:00", "key": ["OPS", "6200", 2026, 4], "field": "actual_amount", "sapValue": "73960.86", "anaplanValue": "61327.72", "winnerSystem": "SAP", "winningValue": "73960.86", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 2}, {"id": 25, "timestamp": "2026-07-05T15:04:12.922077+00:00", "key": ["OPS", "6200", 2026, 4], "field": "budget_amount", "sapValue": "67334.01", "anaplanValue": "74899.25", "winnerSystem": "ANAPLAN", "winningValue": "74899.25", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 24, "timestamp": "2026-07-05T15:04:12.877826+00:00", "key": ["OPS", "6200", 2026, 4], "field": "department_name", "sapValue": "Operations", "anaplanValue": "Operations (Old Name)", "winnerSystem": "SAP", "winningValue": "Operations", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.322897+00:00 >= Anaplan 2026-07-02T15:04:11.322911+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 23, "timestamp": "2026-07-05T15:04:12.841999+00:00", "key": ["OPS", "6000", 2026, 6], "field": "actual_amount", "sapValue": "75007.65", "anaplanValue": "65048.79", "winnerSystem": "SAP", "winningValue": "75007.65", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 2}, {"id": 22, "timestamp": "2026-07-05T15:04:12.698154+00:00", "key": ["OPS", "6000", 2026, 6], "field": "budget_amount", "sapValue": "59643.89", "anaplanValue": "61748.0", "winnerSystem": "ANAPLAN", "winningValue": "61748.0", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 21, "timestamp": "2026-07-05T15:04:12.671577+00:00", "key": ["OPS", "6000", 2026, 6], "field": "department_name", "sapValue": "Operations", "anaplanValue": "Operations (Old Name)", "winnerSystem": "SAP", "winningValue": "Operations", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.319023+00:00 >= Anaplan 2026-07-02T15:04:11.319060+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 20, "timestamp": "2026-07-05T15:04:12.646933+00:00", "key": ["MKT", "6700", 2026, 5], "field": "__record_created__", "sapValue": "None", "anaplanValue": "None", "winnerSystem": "SOURCE", "winningValue": "None", "reason": "record missing in SAP, created from source system", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 19, "timestamp": "2026-07-05T15:04:12.583477+00:00", "key": ["MKT", "6200", 2026, 6], "field": "actual_amount", "sapValue": "63061.99", "anaplanValue": "51951.79", "winnerSystem": "SAP", "winningValue": "63061.99", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 18, "timestamp": "2026-07-05T15:04:12.543601+00:00", "key": ["MKT", "6200", 2026, 6], "field": "budget_amount", "sapValue": "51443.12", "anaplanValue": "57060.47", "winnerSystem": "ANAPLAN", "winningValue": "57060.47", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 17, "timestamp": "2026-07-05T15:04:12.501788+00:00", "key": ["MKT", "6200", 2026, 6], "field": "department_name", "sapValue": "Marketing", "anaplanValue": "Marketing (Old Name)", "winnerSystem": "SAP", "winningValue": "Marketing", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.294777+00:00 >= Anaplan 2026-07-02T15:04:11.294792+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 2}, {"id": 16, "timestamp": "2026-07-05T15:04:12.394857+00:00", "key": ["MKT", "6200", 2026, 5], "field": "__record_created__", "sapValue": "None", "anaplanValue": "None", "winnerSystem": "SOURCE", "winningValue": "None", "reason": "record missing in ANAPLAN, created from source system", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 15, "timestamp": "2026-07-05T15:04:12.342982+00:00", "key": ["MKT", "6000", 2026, 6], "field": "__record_created__", "sapValue": "None", "anaplanValue": "None", "winnerSystem": "SOURCE", "winningValue": "None", "reason": "record missing in ANAPLAN, created from source system", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 14, "timestamp": "2026-07-05T15:04:12.309814+00:00", "key": ["ENG", "6700", 2026, 6], "field": "__record_created__", "sapValue": "None", "anaplanValue": "None", "winnerSystem": "SOURCE", "winningValue": "None", "reason": "record missing in ANAPLAN, created from source system", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 13, "timestamp": "2026-07-05T15:04:12.258317+00:00", "key": ["ENG", "6700", 2026, 5], "field": "actual_amount", "sapValue": "85040.4", "anaplanValue": "72203.81", "winnerSystem": "SAP", "winningValue": "85040.4", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 2}, {"id": 12, "timestamp": "2026-07-05T15:04:12.109625+00:00", "key": ["ENG", "6700", 2026, 5], "field": "budget_amount", "sapValue": "77128.85", "anaplanValue": "74176.3", "winnerSystem": "ANAPLAN", "winningValue": "74176.3", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 11, "timestamp": "2026-07-05T15:04:12.041308+00:00", "key": ["ENG", "6700", 2026, 5], "field": "department_name", "sapValue": "Engineering", "anaplanValue": "Engineering (Old Name)", "winnerSystem": "SAP", "winningValue": "Engineering", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.204763+00:00 >= Anaplan 2026-07-02T15:04:11.204774+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 10, "timestamp": "2026-07-05T15:04:12.022187+00:00", "key": ["ENG", "6200", 2026, 5], "field": "actual_amount", "sapValue": "78651.34", "anaplanValue": "69643.87", "winnerSystem": "SAP", "winningValue": "78651.34", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 9, "timestamp": "2026-07-05T15:04:11.976062+00:00", "key": ["ENG", "6200", 2026, 5], "field": "budget_amount", "sapValue": "63920.33", "anaplanValue": "73053.05", "winnerSystem": "ANAPLAN", "winningValue": "73053.05", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 8, "timestamp": "2026-07-05T15:04:11.920405+00:00", "key": ["ENG", "6200", 2026, 5], "field": "department_name", "sapValue": "Engineering", "anaplanValue": "Engineering (Old Name)", "winnerSystem": "SAP", "winningValue": "Engineering", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.192339+00:00 >= Anaplan 2026-07-02T15:04:11.192372+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 7, "timestamp": "2026-07-05T15:04:11.885567+00:00", "key": ["ENG", "6200", 2026, 4], "field": "actual_amount", "sapValue": "27892.32", "anaplanValue": "25952.13", "winnerSystem": "SAP", "winningValue": "27892.32", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 2}, {"id": 6, "timestamp": "2026-07-05T15:04:11.784058+00:00", "key": ["ENG", "6200", 2026, 4], "field": "budget_amount", "sapValue": "26349.91", "anaplanValue": "24162.12", "winnerSystem": "ANAPLAN", "winningValue": "24162.12", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 5, "timestamp": "2026-07-05T15:04:11.731909+00:00", "key": ["ENG", "6200", 2026, 4], "field": "department_name", "sapValue": "Engineering", "anaplanValue": "Engineering (Old Name)", "winnerSystem": "SAP", "winningValue": "Engineering", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.187438+00:00 >= Anaplan 2026-07-02T15:04:11.187475+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 2}, {"id": 4, "timestamp": "2026-07-05T15:04:11.589749+00:00", "key": ["ENG", "6000", 2026, 6], "field": "__record_created__", "sapValue": "None", "anaplanValue": "None", "winnerSystem": "SOURCE", "winningValue": "None", "reason": "record missing in ANAPLAN, created from source system", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 3, "timestamp": "2026-07-05T15:04:11.550766+00:00", "key": ["ENG", "6000", 2026, 4], "field": "actual_amount", "sapValue": "42248.18", "anaplanValue": "39688.76", "winnerSystem": "SAP", "winningValue": "42248.18", "reason": "field ownership rule: 'actual_amount' is authoritative in SAP", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}, {"id": 2, "timestamp": "2026-07-05T15:04:11.498337+00:00", "key": ["ENG", "6000", 2026, 4], "field": "budget_amount", "sapValue": "42668.29", "anaplanValue": "43127.6", "winnerSystem": "ANAPLAN", "winningValue": "43127.6", "reason": "field ownership rule: 'budget_amount' is authoritative in ANAPLAN", "writeTarget": "SAP", "writeStatus": "success", "retryCount": 1}, {"id": 1, "timestamp": "2026-07-05T15:04:11.439166+00:00", "key": ["ENG", "6000", 2026, 4], "field": "department_name", "sapValue": "Engineering", "anaplanValue": "Engineering (Old Name)", "winnerSystem": "SAP", "winningValue": "Engineering", "reason": "last-write-wins: SAP modified 2026-07-04T15:04:11.173663+00:00 >= Anaplan 2026-07-02T15:04:11.173825+00:00", "writeTarget": "ANAPLAN", "writeStatus": "success", "retryCount": 1}], "records": [{"key": ["ENG", "6000", 2026, 4], "department": "Engineering", "deptCode": "ENG", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 4, "sap": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 42248.18, "budget_amount": 43127.6, "currency": "USD", "modified_at": "2026-07-05T15:04:11.444736+00:00"}, "anaplan": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 42248.18, "budget_amount": 43127.6, "currency": "USD", "modified_at": "2026-07-05T15:04:11.503563+00:00"}}, {"key": ["ENG", "6000", 2026, 5], "department": "Engineering", "deptCode": "ENG", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 5, "sap": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 41567.33, "budget_amount": 45598.22, "currency": "USD", "modified_at": "2026-06-30T15:04:11.178617+00:00"}, "anaplan": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 41567.33, "budget_amount": 45598.22, "currency": "USD", "modified_at": "2026-06-30T15:04:11.178631+00:00"}}, {"key": ["ENG", "6000", 2026, 6], "department": "Engineering", "deptCode": "ENG", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 6, "sap": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 22324.45, "budget_amount": 22624.7, "currency": "USD", "modified_at": "2026-07-04T15:04:11.183539+00:00"}, "anaplan": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 22324.45, "budget_amount": 22624.7, "currency": "USD", "modified_at": "2026-07-05T15:04:11.554733+00:00"}}, {"key": ["ENG", "6200", 2026, 4], "department": "Engineering", "deptCode": "ENG", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 4, "sap": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 27892.32, "budget_amount": 24162.12, "currency": "USD", "modified_at": "2026-07-05T15:04:11.737538+00:00"}, "anaplan": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 27892.32, "budget_amount": 24162.12, "currency": "USD", "modified_at": "2026-07-05T15:04:11.787547+00:00"}}, {"key": ["ENG", "6200", 2026, 5], "department": "Engineering", "deptCode": "ENG", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 5, "sap": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 78651.34, "budget_amount": 73053.05, "currency": "USD", "modified_at": "2026-07-05T15:04:11.928609+00:00"}, "anaplan": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 78651.34, "budget_amount": 73053.05, "currency": "USD", "modified_at": "2026-07-05T15:04:11.979652+00:00"}}, {"key": ["ENG", "6200", 2026, 6], "department": "Engineering", "deptCode": "ENG", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 6, "sap": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 24928.44, "budget_amount": 23260.79, "currency": "USD", "modified_at": "2026-06-30T15:04:11.197115+00:00"}, "anaplan": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 24928.44, "budget_amount": 23260.79, "currency": "USD", "modified_at": "2026-06-30T15:04:11.197147+00:00"}}, {"key": ["ENG", "6700", 2026, 4], "department": "Engineering", "deptCode": "ENG", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 4, "sap": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 27797.13, "budget_amount": 30097.86, "currency": "USD", "modified_at": "2026-06-30T15:04:11.201169+00:00"}, "anaplan": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 27797.13, "budget_amount": 30097.86, "currency": "USD", "modified_at": "2026-06-30T15:04:11.201199+00:00"}}, {"key": ["ENG", "6700", 2026, 5], "department": "Engineering", "deptCode": "ENG", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 5, "sap": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 85040.4, "budget_amount": 74176.3, "currency": "USD", "modified_at": "2026-07-05T15:04:12.066027+00:00"}, "anaplan": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 85040.4, "budget_amount": 74176.3, "currency": "USD", "modified_at": "2026-07-05T15:04:12.115663+00:00"}}, {"key": ["ENG", "6700", 2026, 6], "department": "Engineering", "deptCode": "ENG", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 6, "sap": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 53240.55, "budget_amount": 58342.11, "currency": "USD", "modified_at": "2026-07-04T15:04:11.209819+00:00"}, "anaplan": {"department_code": "ENG", "department_name": "Engineering", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 53240.55, "budget_amount": 58342.11, "currency": "USD", "modified_at": "2026-07-05T15:04:12.262572+00:00"}}, {"key": ["MKT", "6000", 2026, 4], "department": "Marketing", "deptCode": "MKT", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 4, "sap": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 74194.47, "budget_amount": 77534.74, "currency": "USD", "modified_at": "2026-06-30T15:04:11.254197+00:00"}, "anaplan": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 74194.47, "budget_amount": 77534.74, "currency": "USD", "modified_at": "2026-06-30T15:04:11.254229+00:00"}}, {"key": ["MKT", "6000", 2026, 5], "department": "Marketing", "deptCode": "MKT", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 5, "sap": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 60426.59, "budget_amount": 66805.69, "currency": "USD", "modified_at": "2026-06-30T15:04:11.257851+00:00"}, "anaplan": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 60426.59, "budget_amount": 66805.69, "currency": "USD", "modified_at": "2026-06-30T15:04:11.257866+00:00"}}, {"key": ["MKT", "6000", 2026, 6], "department": "Marketing", "deptCode": "MKT", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 6, "sap": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 29330.92, "budget_amount": 31763.39, "currency": "USD", "modified_at": "2026-07-04T15:04:11.262154+00:00"}, "anaplan": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 29330.92, "budget_amount": 31763.39, "currency": "USD", "modified_at": "2026-07-05T15:04:12.314520+00:00"}}, {"key": ["MKT", "6200", 2026, 4], "department": "Marketing", "deptCode": "MKT", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 4, "sap": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 68307.13, "budget_amount": 73776.31, "currency": "USD", "modified_at": "2026-06-30T15:04:11.265533+00:00"}, "anaplan": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 68307.13, "budget_amount": 73776.31, "currency": "USD", "modified_at": "2026-06-30T15:04:11.265549+00:00"}}, {"key": ["MKT", "6200", 2026, 5], "department": "Marketing", "deptCode": "MKT", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 5, "sap": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 50885.07, "budget_amount": 47366.48, "currency": "USD", "modified_at": "2026-07-04T15:04:11.269952+00:00"}, "anaplan": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 50885.07, "budget_amount": 47366.48, "currency": "USD", "modified_at": "2026-07-05T15:04:12.348507+00:00"}}, {"key": ["MKT", "6200", 2026, 6], "department": "Marketing", "deptCode": "MKT", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 6, "sap": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 63061.99, "budget_amount": 57060.47, "currency": "USD", "modified_at": "2026-07-05T15:04:12.507210+00:00"}, "anaplan": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 63061.99, "budget_amount": 57060.47, "currency": "USD", "modified_at": "2026-07-05T15:04:12.547549+00:00"}}, {"key": ["MKT", "6700", 2026, 4], "department": "Marketing", "deptCode": "MKT", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 4, "sap": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 38820.49, "budget_amount": 39489.47, "currency": "USD", "modified_at": "2026-06-30T15:04:11.299747+00:00"}, "anaplan": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 38820.49, "budget_amount": 39489.47, "currency": "USD", "modified_at": "2026-06-30T15:04:11.299760+00:00"}}, {"key": ["MKT", "6700", 2026, 5], "department": "Marketing", "deptCode": "MKT", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 5, "sap": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 89390.54, "budget_amount": 81893.5, "currency": "USD", "modified_at": "2026-07-05T15:04:12.589533+00:00"}, "anaplan": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 89390.54, "budget_amount": 81893.5, "currency": "USD", "modified_at": "2026-07-04T15:04:11.304746+00:00"}}, {"key": ["MKT", "6700", 2026, 6], "department": "Marketing", "deptCode": "MKT", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 6, "sap": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 30601.79, "budget_amount": 32335.24, "currency": "USD", "modified_at": "2026-06-30T15:04:11.305235+00:00"}, "anaplan": {"department_code": "MKT", "department_name": "Marketing", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 30601.79, "budget_amount": 32335.24, "currency": "USD", "modified_at": "2026-06-30T15:04:11.305246+00:00"}}, {"key": ["OPS", "6000", 2026, 4], "department": "Operations", "deptCode": "OPS", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 4, "sap": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 54908.99, "budget_amount": 53947.39, "currency": "USD", "modified_at": "2026-06-30T15:04:11.309452+00:00"}, "anaplan": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 54908.99, "budget_amount": 53947.39, "currency": "USD", "modified_at": "2026-06-30T15:04:11.309487+00:00"}}, {"key": ["OPS", "6000", 2026, 5], "department": "Operations", "deptCode": "OPS", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 5, "sap": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 19957.69, "budget_amount": 20286.55, "currency": "USD", "modified_at": "2026-06-30T15:04:11.314475+00:00"}, "anaplan": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 19957.69, "budget_amount": 20286.55, "currency": "USD", "modified_at": "2026-06-30T15:04:11.314493+00:00"}}, {"key": ["OPS", "6000", 2026, 6], "department": "Operations", "deptCode": "OPS", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 6, "sap": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 75007.65, "budget_amount": 61748.0, "currency": "USD", "modified_at": "2026-07-05T15:04:12.677451+00:00"}, "anaplan": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 75007.65, "budget_amount": 61748.0, "currency": "USD", "modified_at": "2026-07-05T15:04:12.702203+00:00"}}, {"key": ["OPS", "6200", 2026, 4], "department": "Operations", "deptCode": "OPS", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 4, "sap": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 73960.86, "budget_amount": 74899.25, "currency": "USD", "modified_at": "2026-07-05T15:04:12.882518+00:00"}, "anaplan": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 73960.86, "budget_amount": 74899.25, "currency": "USD", "modified_at": "2026-07-05T15:04:12.926957+00:00"}}, {"key": ["OPS", "6200", 2026, 5], "department": "Operations", "deptCode": "OPS", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 5, "sap": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 74218.48, "budget_amount": 75851.12, "currency": "USD", "modified_at": "2026-06-30T15:04:11.327060+00:00"}, "anaplan": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 74218.48, "budget_amount": 75851.12, "currency": "USD", "modified_at": "2026-06-30T15:04:11.327097+00:00"}}, {"key": ["OPS", "6200", 2026, 6], "department": "Operations", "deptCode": "OPS", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 6, "sap": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 27979.41, "budget_amount": 27247.6, "currency": "USD", "modified_at": "2026-07-04T15:04:11.332628+00:00"}, "anaplan": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 27979.41, "budget_amount": 27247.6, "currency": "USD", "modified_at": "2026-07-05T15:04:13.063542+00:00"}}, {"key": ["OPS", "6700", 2026, 4], "department": "Operations", "deptCode": "OPS", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 4, "sap": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 23274.79, "budget_amount": 24714.33, "currency": "USD", "modified_at": "2026-07-05T15:04:13.111984+00:00"}, "anaplan": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 23274.79, "budget_amount": 24714.33, "currency": "USD", "modified_at": "2026-07-04T15:04:11.337178+00:00"}}, {"key": ["OPS", "6700", 2026, 5], "department": "Operations", "deptCode": "OPS", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 5, "sap": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 39883.99, "budget_amount": 43803.76, "currency": "USD", "modified_at": "2026-07-04T15:04:11.337751+00:00"}, "anaplan": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 39883.99, "budget_amount": 43803.76, "currency": "USD", "modified_at": "2026-07-05T15:04:13.151479+00:00"}}, {"key": ["OPS", "6700", 2026, 6], "department": "Operations", "deptCode": "OPS", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 6, "sap": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 28150.42, "budget_amount": 30588.55, "currency": "USD", "modified_at": "2026-06-30T15:04:11.341829+00:00"}, "anaplan": {"department_code": "OPS", "department_name": "Operations", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 28150.42, "budget_amount": 30588.55, "currency": "USD", "modified_at": "2026-06-30T15:04:11.341847+00:00"}}, {"key": ["SLS", "6000", 2026, 4], "department": "Sales", "deptCode": "SLS", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 4, "sap": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 35658.88, "budget_amount": 34417.11, "currency": "USD", "modified_at": "2026-06-30T15:04:11.215891+00:00"}, "anaplan": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 35658.88, "budget_amount": 34417.11, "currency": "USD", "modified_at": "2026-06-30T15:04:11.215909+00:00"}}, {"key": ["SLS", "6000", 2026, 5], "department": "Sales", "deptCode": "SLS", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 5, "sap": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 42708.85, "budget_amount": 41990.3, "currency": "USD", "modified_at": "2026-06-30T15:04:11.220066+00:00"}, "anaplan": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 42708.85, "budget_amount": 41990.3, "currency": "USD", "modified_at": "2026-06-30T15:04:11.220098+00:00"}}, {"key": ["SLS", "6000", 2026, 6], "department": "Sales", "deptCode": "SLS", "glAccount": "6000", "glName": "Salaries & Wages", "fy": 2026, "fm": 6, "sap": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 47685.07, "budget_amount": 41898.74, "currency": "USD", "modified_at": "2026-07-05T15:04:13.307201+00:00"}, "anaplan": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6000", "gl_account_name": "Salaries & Wages", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 47685.07, "budget_amount": 41898.74, "currency": "USD", "modified_at": "2026-07-05T15:04:13.352180+00:00"}}, {"key": ["SLS", "6200", 2026, 4], "department": "Sales", "deptCode": "SLS", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 4, "sap": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 67587.87, "budget_amount": 64940.72, "currency": "USD", "modified_at": "2026-07-05T15:04:13.443331+00:00"}, "anaplan": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 67587.87, "budget_amount": 64940.72, "currency": "USD", "modified_at": "2026-07-05T15:04:13.477138+00:00"}}, {"key": ["SLS", "6200", 2026, 5], "department": "Sales", "deptCode": "SLS", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 5, "sap": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 30036.92, "budget_amount": 28171.01, "currency": "USD", "modified_at": "2026-07-05T15:04:13.557661+00:00"}, "anaplan": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 30036.92, "budget_amount": 28171.01, "currency": "USD", "modified_at": "2026-07-05T15:04:13.590768+00:00"}}, {"key": ["SLS", "6200", 2026, 6], "department": "Sales", "deptCode": "SLS", "glAccount": "6200", "glName": "Software & Subscriptions", "fy": 2026, "fm": 6, "sap": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 27379.53, "budget_amount": 25306.53, "currency": "USD", "modified_at": "2026-07-05T15:04:13.768716+00:00"}, "anaplan": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6200", "gl_account_name": "Software & Subscriptions", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 27379.53, "budget_amount": 25306.53, "currency": "USD", "modified_at": "2026-07-05T15:04:13.798105+00:00"}}, {"key": ["SLS", "6700", 2026, 4], "department": "Sales", "deptCode": "SLS", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 4, "sap": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 50838.25, "budget_amount": 41411.01, "currency": "USD", "modified_at": "2026-07-05T15:04:13.865642+00:00"}, "anaplan": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 4, "actual_amount": 50838.25, "budget_amount": 41411.01, "currency": "USD", "modified_at": "2026-07-05T15:04:13.907548+00:00"}}, {"key": ["SLS", "6700", 2026, 5], "department": "Sales", "deptCode": "SLS", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 5, "sap": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 85805.71, "budget_amount": 78797.74, "currency": "USD", "modified_at": "2026-06-30T15:04:11.246363+00:00"}, "anaplan": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 5, "actual_amount": 85805.71, "budget_amount": 78797.74, "currency": "USD", "modified_at": "2026-06-30T15:04:11.246395+00:00"}}, {"key": ["SLS", "6700", 2026, 6], "department": "Sales", "deptCode": "SLS", "glAccount": "6700", "glName": "Cloud Infrastructure", "fy": 2026, "fm": 6, "sap": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 71530.25, "budget_amount": 76326.53, "currency": "USD", "modified_at": "2026-07-05T15:04:13.965063+00:00"}, "anaplan": {"department_code": "SLS", "department_name": "Sales", "gl_account": "6700", "gl_account_name": "Cloud Infrastructure", "fiscal_year": 2026, "fiscal_month": 6, "actual_amount": 71530.25, "budget_amount": 76326.53, "currency": "USD", "modified_at": "2026-07-05T15:04:14.003637+00:00"}}]};</script>
+<style>
+  :root{
+    --bg:         #12151A;
+    --panel:      #181C22;
+    --panel-2:    #1F242C;
+    --line:       #2A303A;
+    --line-soft:  #22262E;
+    --text:       #E4E7EB;
+    --text-dim:   #8A909B;
+    --text-mute:  #5C626C;
+    --sap:        #4FC3A1;
+    --sap-bg:     #16302A;
+    --sap-text:   #7FE0BE;
+    --anaplan:    #E0A339;
+    --anaplan-bg: #332612;
+    --anaplan-text:#F4C464;
+    --fail:       #E0645A;
+    --fail-bg:    #331A18;
+    --focus:      #6FA8E0;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);}
+  body{
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+  }
+  .mono{font-family:'JetBrains Mono',monospace;}
+  ::selection{background:var(--focus); color:#0A0C0F;}
+  :focus-visible{outline:2px solid var(--focus); outline-offset:2px;}
+
+  .wrap{max-width:1280px; margin:0 auto; padding:0 28px 80px;}
+
+  header{
+    padding:30px 28px 20px;
+    max-width:1280px; margin:0 auto;
+    display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:14px;
+    border-bottom:1px solid var(--line);
+  }
+  header h1{
+    font-family:'Space Grotesk',sans-serif; font-weight:600;
+    font-size:22px; margin:0 0 4px; letter-spacing:-0.01em;
+  }
+  header .subtitle{ font-size:13px; color:var(--text-dim); }
+  header .system-pair{
+    display:flex; align-items:center; gap:10px;
+    font-family:'JetBrains Mono',monospace; font-size:12px;
+  }
+  .sys-chip{
+    display:inline-flex; align-items:center; gap:6px;
+    padding:5px 11px; border-radius:4px; font-weight:500;
+  }
+  .sys-chip.sap{ background:var(--sap-bg); color:var(--sap-text); }
+  .sys-chip.anaplan{ background:var(--anaplan-bg); color:var(--anaplan-text); }
+  .sys-chip .dot{ width:6px; height:6px; border-radius:50%; background:currentColor; }
+  .sync-arrow{ color:var(--text-mute); font-size:14px; }
+
+  .stat-grid{
+    display:grid; grid-template-columns:repeat(6,1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line);
+    margin:22px 0 26px; border-radius:6px; overflow:hidden;
+  }
+  .stat{ background:var(--panel); padding:16px 14px; }
+  .stat .label{ font-size:10.5px; text-transform:uppercase; letter-spacing:0.08em; color:var(--text-mute); margin-bottom:8px; }
+  .stat .value{ font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:22px; }
+  .stat .value.sap{ color:var(--sap-text); }
+  .stat .value.anaplan{ color:var(--anaplan-text); }
+  .stat .value.fail{ color:var(--fail); }
+  @media (max-width: 900px){ .stat-grid{ grid-template-columns:repeat(3,1fr);} }
+
+  .section-title{
+    font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:15px;
+    margin:0 0 12px; display:flex; align-items:center; justify-content:space-between;
+  }
+  .section-title .meta{ font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--text-mute); font-weight:400; }
+
+  .layout{ display:grid; grid-template-columns:1.3fr 1fr; gap:24px; align-items:start; }
+  @media (max-width:980px){ .layout{grid-template-columns:1fr;} }
+
+  .panel{ background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:18px; }
+
+  .filter-row{ display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+  .filter-btn{
+    font-family:'JetBrains Mono',monospace; font-size:11px;
+    background:var(--panel-2); border:1px solid var(--line); color:var(--text-dim);
+    padding:6px 11px; border-radius:4px; cursor:pointer;
+  }
+  .filter-btn.active{ background:var(--focus); color:#0A0C0F; border-color:var(--focus); }
+  .filter-btn:hover:not(.active){ border-color:var(--text-mute); }
+
+  .audit-list{ display:flex; flex-direction:column; gap:0; max-height:640px; overflow-y:auto; }
+  .audit-row{
+    display:grid; grid-template-columns:16px 1fr auto; gap:10px; align-items:start;
+    padding:10px 4px; border-bottom:1px solid var(--line-soft); cursor:pointer;
+  }
+  .audit-row:hover{ background:var(--panel-2); }
+  .audit-row .bar{ width:3px; height:100%; min-height:28px; border-radius:2px; }
+  .audit-row .bar.SAP{ background:var(--sap); }
+  .audit-row .bar.ANAPLAN{ background:var(--anaplan); }
+  .audit-row .bar.SOURCE{ background:var(--text-mute); }
+  .audit-main .key{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--text-dim); }
+  .audit-main .field{ font-size:13px; font-weight:500; margin:2px 0; }
+  .audit-main .reason{ font-size:11.5px; color:var(--text-mute); }
+  .audit-side{ text-align:right; font-family:'JetBrains Mono',monospace; font-size:11px; }
+  .winner-tag{ display:inline-block; padding:2px 8px; border-radius:3px; font-weight:600; font-size:10.5px; letter-spacing:0.03em; }
+  .winner-tag.SAP{ background:var(--sap-bg); color:var(--sap-text); }
+  .winner-tag.ANAPLAN{ background:var(--anaplan-bg); color:var(--anaplan-text); }
+  .winner-tag.SOURCE{ background:var(--panel-2); color:var(--text-dim); }
+  .retry-note{ display:block; margin-top:4px; color:var(--text-mute); }
+
+  .diff-values{ display:flex; gap:6px; font-size:11px; margin-top:4px; flex-wrap:wrap; }
+  .diff-val{ padding:1px 7px; border-radius:3px; font-family:'JetBrains Mono',monospace; }
+  .diff-val.sap-val{ background:var(--sap-bg); color:var(--sap-text); }
+  .diff-val.anaplan-val{ background:var(--anaplan-bg); color:var(--anaplan-text); }
+  .diff-val.strike{ text-decoration:line-through; opacity:0.55; }
+
+  /* record browser */
+  .record-select{ width:100%; margin-bottom:14px; }
+  select{
+    width:100%; font-family:'JetBrains Mono',monospace; font-size:12.5px;
+    background:var(--panel-2); color:var(--text); border:1px solid var(--line);
+    border-radius:5px; padding:9px 10px;
+  }
+  .record-card{ border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+  .record-header{
+    padding:12px 14px; background:var(--panel-2); border-bottom:1px solid var(--line);
+    font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:13.5px;
+  }
+  .record-header .period{ font-family:'JetBrains Mono',monospace; font-weight:400; font-size:11px; color:var(--text-mute); margin-left:8px; }
+  table.compare{ width:100%; border-collapse:collapse; font-size:12px; }
+  table.compare th{
+    text-align:left; font-family:'JetBrains Mono',monospace; font-size:10px; text-transform:uppercase;
+    letter-spacing:0.06em; color:var(--text-mute); padding:9px 12px; border-bottom:1px solid var(--line);
+  }
+  table.compare th.sap-col{ color:var(--sap-text); }
+  table.compare th.anaplan-col{ color:var(--anaplan-text); }
+  table.compare td{ padding:9px 12px; border-bottom:1px solid var(--line-soft); font-family:'JetBrains Mono',monospace; }
+  table.compare td.field-name{ font-family:'Inter',sans-serif; color:var(--text-dim); font-size:12px; }
+  table.compare tr.match td.sap-col, table.compare tr.match td.anaplan-col{ color:var(--text); }
+  table.compare tr.owned-sap td.sap-col{ color:var(--sap-text); font-weight:600; }
+  table.compare tr.owned-anaplan td.anaplan-col{ color:var(--anaplan-text); font-weight:600; }
+  .owner-pill{ font-size:9.5px; padding:1px 6px; border-radius:3px; margin-left:6px; font-family:'JetBrains Mono',monospace; vertical-align:1px; }
+  .owner-pill.sap{ background:var(--sap-bg); color:var(--sap-text); }
+  .owner-pill.anaplan{ background:var(--anaplan-bg); color:var(--anaplan-text); }
+
+  footer{
+    max-width:1280px; margin:36px auto 0; padding:16px 28px 0; border-top:1px solid var(--line);
+    font-family:'JetBrains Mono',monospace; font-size:10.5px; color:var(--text-mute);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+
+  ::-webkit-scrollbar{ width:8px; }
+  ::-webkit-scrollbar-thumb{ background:var(--line); border-radius:4px; }
+  ::-webkit-scrollbar-track{ background:transparent; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Vendor Sync Engine</h1>
+    <div class="subtitle">Bidirectional reconciliation audit trail</div>
+  </div>
+  <div class="system-pair">
+    <span class="sys-chip sap"><span class="dot"></span>SAP</span>
+    <span class="sync-arrow">&#8644;</span>
+    <span class="sys-chip anaplan"><span class="dot"></span>ANAPLAN</span>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stat-grid" id="statGrid"></div>
+
+  <div class="layout">
+    <div>
+      <div class="section-title">
+        Audit trail
+        <span class="meta" id="auditMeta"></span>
+      </div>
+      <div class="panel">
+        <div class="filter-row" id="filterRow"></div>
+        <div class="audit-list" id="auditList"></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-title">Record inspector</div>
+      <div class="panel">
+        <select id="recordSelect" class="record-select"></select>
+        <div class="record-card" id="recordCard"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>Field ownership: actual_amount &#8592; SAP &nbsp;&#8226;&nbsp; budget_amount &#8592; ANAPLAN &nbsp;&#8226;&nbsp; other fields &#8592; last-write-wins</span>
+  <span>Sync engine core &#8226; retry-with-backoff &#8226; audit-logged</span>
+</footer>
+
+<script>
+const DATA = window.SYNC_DATA || {summary:{}, audit:[], records:[]};
+const { summary, audit, records } = DATA;
+
+function fmtVal(v) {
+  if (v === null || v === undefined || v === 'None') return '—';
+  const n = parseFloat(v);
+  if (!isNaN(n) && /^-?\d+(\.\d+)?$/.test(String(v).trim())) {
+    return n.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
+  }
+  return v;
+}
+
+function keyLabel(key) {
+  return `${key[0]} / GL ${key[1]} / FY${key[2]} M${String(key[3]).padStart(2,'0')}`;
+}
+
+function renderStats() {
+  const grid = document.getElementById('statGrid');
+  const items = [
+    { label: 'Records synced', value: summary.totalKeys },
+    { label: 'Field resolutions', value: summary.fieldResolutions },
+    { label: 'Records created', value: summary.recordsCreated },
+    { label: 'SAP won', value: summary.sapWins, cls: 'sap' },
+    { label: 'Anaplan won', value: summary.anaplanWins, cls: 'anaplan' },
+    { label: 'Writes failed', value: summary.writesFailed, cls: summary.writesFailed > 0 ? 'fail' : '' },
+  ];
+  grid.innerHTML = items.map(i => `
+    <div class="stat">
+      <div class="label">${i.label}</div>
+      <div class="value ${i.cls || ''}">${i.value}</div>
+    </div>
+  `).join('');
+}
+
+let activeFilter = 'ALL';
+
+function renderFilters() {
+  const filters = [
+    { id: 'ALL', label: 'All events' },
+    { id: 'SAP', label: 'SAP won' },
+    { id: 'ANAPLAN', label: 'Anaplan won' },
+    { id: 'CREATED', label: 'Records created' },
+  ];
+  document.getElementById('filterRow').innerHTML = filters.map(f => `
+    <button class="filter-btn ${f.id === activeFilter ? 'active' : ''}" data-filter="${f.id}">${f.label}</button>
+  `).join('');
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeFilter = btn.dataset.filter;
+      renderFilters();
+      renderAudit();
+    });
+  });
+}
+
+function renderAudit() {
+  let rows = audit.slice();
+  if (activeFilter === 'SAP') rows = rows.filter(r => r.winnerSystem === 'SAP');
+  else if (activeFilter === 'ANAPLAN') rows = rows.filter(r => r.winnerSystem === 'ANAPLAN');
+  else if (activeFilter === 'CREATED') rows = rows.filter(r => r.field === '__record_created__');
+
+  document.getElementById('auditMeta').textContent = `${rows.length} of ${audit.length} events`;
+
+  const list = document.getElementById('auditList');
+  list.innerHTML = rows.map(r => {
+    const isCreate = r.field === '__record_created__';
+    const fieldLabel = isCreate ? 'Record created' : r.field;
+    const retryNote = r.retryCount > 1
+      ? `<span class="retry-note">${r.retryCount} attempts (retried after transient failure)</span>`
+      : (r.retryCount === 1 ? '' : '');
+    const diffHtml = (!isCreate) ? `
+      <div class="diff-values">
+        <span class="diff-val sap-val ${r.winnerSystem !== 'SAP' ? 'strike' : ''}">SAP: ${fmtVal(r.sapValue)}</span>
+        <span class="diff-val anaplan-val ${r.winnerSystem !== 'ANAPLAN' ? 'strike' : ''}">Anaplan: ${fmtVal(r.anaplanValue)}</span>
+      </div>` : '';
+    return `
+      <div class="audit-row">
+        <div class="bar ${r.winnerSystem}"></div>
+        <div class="audit-main">
+          <div class="key">${keyLabel(r.key)}</div>
+          <div class="field">${fieldLabel}</div>
+          <div class="reason">${r.reason}</div>
+          ${diffHtml}
+        </div>
+        <div class="audit-side">
+          <span class="winner-tag ${r.winnerSystem}">${r.winnerSystem}</span>
+          ${retryNote}
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function populateRecordSelect() {
+  const select = document.getElementById('recordSelect');
+  select.innerHTML = records.map((r, i) =>
+    `<option value="${i}">${r.department} — GL ${r.glAccount} (${r.glName}) — FY${r.fy} M${String(r.fm).padStart(2,'0')}</option>`
+  ).join('');
+  select.addEventListener('change', () => renderRecordCard(parseInt(select.value)));
+  renderRecordCard(0);
+}
+
+const OWNERSHIP = { actual_amount: 'sap', budget_amount: 'anaplan' };
+const COMPARE_FIELDS = [
+  ['department_name', 'Department'],
+  ['gl_account_name', 'GL account'],
+  ['budget_amount', 'Budget'],
+  ['actual_amount', 'Actual'],
+  ['currency', 'Currency'],
+];
+
+function renderRecordCard(idx) {
+  const rec = records[idx];
+  const card = document.getElementById('recordCard');
+  const rows = COMPARE_FIELDS.map(([field, label]) => {
+    const sapVal = rec.sap ? rec.sap[field] : null;
+    const anaplanVal = rec.anaplan ? rec.anaplan[field] : null;
+    const match = sapVal === anaplanVal;
+    const owner = OWNERSHIP[field];
+    let rowClass = match ? 'match' : '';
+    if (owner === 'sap') rowClass += ' owned-sap';
+    if (owner === 'anaplan') rowClass += ' owned-anaplan';
+    const pill = owner ? `<span class="owner-pill ${owner}">${owner}</span>` : '';
+    return `
+      <tr class="${rowClass}">
+        <td class="field-name">${label}${pill}</td>
+        <td class="sap-col">${fmtVal(sapVal)}</td>
+        <td class="anaplan-col">${fmtVal(anaplanVal)}</td>
+      </tr>
+    `;
+  }).join('');
+
+  card.innerHTML = `
+    <div class="record-header">
+      ${rec.department} <span class="period">GL ${rec.glAccount} &middot; FY${rec.fy} M${String(rec.fm).padStart(2,'0')}</span>
+    </div>
+    <table class="compare">
+      <thead>
+        <tr><th>Field</th><th class="sap-col">SAP</th><th class="anaplan-col">Anaplan</th></tr>
+      </thead>
+      <tbody>${rows}</tbody>
+    </table>
+  `;
+}
+
+renderStats();
+renderFilters();
+renderAudit();
+populateRecordSelect();
+</script>
+</body>
+</html>
